@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { site } from '@/content/site';
+import { SiteCredit } from './SiteCredit';
 
 const RECHTLICHES = [
   { label: 'Kontakt', href: '/kontakt' },
@@ -106,6 +107,9 @@ export function Footer() {
                 </li>
               ))}
             </ul>
+          </div>
+          <div className="mt-6">
+            <SiteCredit />
           </div>
         </div>
       </div>

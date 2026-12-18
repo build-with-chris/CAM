@@ -278,6 +278,13 @@ export const site = {
     // Wortlaut von pepe-dome.de
     foerderhinweis: "Der Pepe Dome wird vom Kulturreferat der Landeshauptstadt München und von Kreativ München gefördert sowie durch Städtebauförderungsmittel von Bund, Freistaat Bayern und Landeshauptstadt München.",
     trustLine: "Circus Akademie München e.V. – Förderung von zeitgenössischem Zirkus in München und Bayern.",
+    // Wortlaut von Artist Webdesign vorgegeben.
+    credit: {
+      einleitung: "Website von",
+      name: "Artist Webdesign",
+      href: "https://www.artist-webdesign.de/",
+      zusatz: "Webdesign für Artists und kleine Unternehmen",
+    },
   },
   sponsoring: {
     hero: {
